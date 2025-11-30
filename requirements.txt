@@ -1,0 +1,8 @@
+# Project dependencies for Coin Collector (multiplayer prototype)
+# Install with: pip install -r requirements.txt
+
+pygame>=2.0.0
+
+# Notes:
+# - This project uses only the Python standard library plus Pygame for rendering/input.
+# - Tested with Python 3.8+ on Windows. If you run into issues, try upgrading Pygame to the latest release.
